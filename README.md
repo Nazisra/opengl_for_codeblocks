@@ -1,5 +1,6 @@
 Author : Nazmul Rahad 
 id: 024231005101183
+instructor: Yamina islam
 
 # OpenGL Setup for Code::Blocks
 
